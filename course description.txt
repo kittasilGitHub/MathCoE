@@ -1,0 +1,13 @@
+Course Description
+ไทย: 
+ฟังก์ชันหลายตัวแปร ฟังก์ชันค่าจริงและฟังก์ชันค่าเวกเตอร์ ฟังก์ชันอนุพันธ์ของฟังก์ชันหลายตัวแปร
+เกรเดียน ระบบพิกัดเชิงขั้ว ระนาบเชิงซ้อน รูปทรงเรขาคณิต เวกเตอร์ ปริภูมิเวกเตอร์ นอร์ม เวกเตอร์โปรดัก
+เวกเตอร์เฉพาะ การแปลงเชิงเส้น การดำเนินการทางเมทริกซ์ อันดับและดีเทอร์มิแนนต์ การคำนวณเชิงตัวเลข การ
+ประมาณความเที่ยง ความผิดพลาดจากการตัดปลายและการปัดเศษ ระบบสมการพีชคณิตเชิงเส้น การประมาณค่า
+ในช่วง การประมาณค่านอกช่วง การปรับเส้นโค้งและการประมาณฟังก์ชัน 
+
+English:
+Function of several variables; Real-valued function and vector-valued functions; multivariable calculus and gradients; 
+polar coordinate and complex plane; geometric shapes; vector and vector spaces; norm; vector products;, eigenvalues and eigenvectors;
+ linear combination; matrix operations; rank; determinant; Numerical calculations; accuracy estimation; truncation and rounding errors; 
+linear algebraic equations; interpolation;extrapolation; curve fitting and function approximation"
